@@ -41,9 +41,11 @@ export async function render(ctx) {
         ${kpi('مغلقة ومعتمدة', fmtNum(c.closed), '#/requests?status=closed', '', '#157347')}
         ${kpi('متأخرة', fmtNum(c.overdue), '#/requests?overdue=1', c.overdue ? 'is-alert' : '', '#B42318')}
         ${kpi('عاجلة مفتوحة', fmtNum(c.urgent), '#/requests?priority=urgent&status=open', c.urgent ? 'is-alert' : '', '#B42318')}
+      </div>
+      ${d.costs || d.inventory ? html`<div class="kpis kpis-secondary">
         ${d.costs ? kpi(`إجمالي تكاليف الصيانة (${CURRENCY})`, fmtNum(Math.round(d.costs.totals.total)), '#/reports?tab=costs') : ''}
         ${d.inventory ? kpi('أصناف منخفضة المخزون', fmtNum(d.inventory.low), '#/inventory?low=1', d.inventory.low ? 'is-warn' : '') : ''}
-      </div>
+      </div>` : ''}
 
       <div class="grid grid-2">
         <section class="panel">
