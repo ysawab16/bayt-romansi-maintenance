@@ -1,0 +1,24 @@
+/* demo build only */
+.demo-badge {
+  position: fixed; bottom: 12px; left: 12px; z-index: 90; pointer-events: none;
+  background: var(--amber-500); color: var(--coffee-900, #2A1411); font-weight: 700; font-size: 12.5px;
+  padding: 5px 12px; border-radius: 999px; box-shadow: var(--shadow-pop);
+}
+.demo-accounts { display: none; }
+body:has(#login) .demo-accounts {
+  display: block; position: fixed; inset-inline: 0; bottom: 0; z-index: 80;
+  background: var(--surface); border-top: 3px solid var(--amber-500); box-shadow: var(--shadow-pop);
+  padding: 14px 18px 18px; text-align: center;
+}
+body:has(#login) .demo-badge { display: none; }
+.demo-accounts strong { display: block; margin-bottom: 10px; color: var(--coffee-800); }
+.demo-accounts div { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.demo-accounts button {
+  border: 1px solid var(--line, #DADCE0); background: #fff; border-radius: 10px; padding: 8px 14px; cursor: pointer;
+  font: inherit; font-weight: 600; min-height: 44px; display: flex; flex-direction: column; align-items: center; line-height: 1.3;
+}
+.demo-accounts button:hover { border-color: var(--coffee-800); background: #FBF7F5; }
+.demo-accounts small { font-weight: 400; color: var(--muted, #6A6562); direction: ltr; }
+.demo-accounts p { margin: 10px 0 0; font-size: 13px; color: var(--muted, #6A6562); }
+body:has(#login) { padding-bottom: 190px; }
+@media print { .demo-badge, .demo-accounts { display: none !important; } }

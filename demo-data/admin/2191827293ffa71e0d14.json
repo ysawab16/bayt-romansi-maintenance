@@ -1,0 +1,1 @@
+{"id":1,"username":"admin","full_name":"مدير النظام","role":"system_admin","role_label":"مدير النظام","entity":{"id":13,"name":"مدير النظام","kind":"sys_admin"},"specialty":null,"must_change_password":false,"perms":["*"]}

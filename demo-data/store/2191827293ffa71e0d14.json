@@ -1,0 +1,1 @@
+{"id":6,"username":"store","full_name":"ماجد الدوسري","role":"inventory_officer","role_label":"مسؤول المخزون","entity":null,"specialty":null,"must_change_password":false,"perms":["inventory.view","inventory.manage","inventory.approve_issue","inventory.record_usage","requests.view_all","reports.inventory","pm.view"]}
