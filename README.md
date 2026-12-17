@@ -159,6 +159,8 @@ npm run backup
 
 ## 7. النشر على الإنترنت (MaintenanceBaytRomansi.com)
 
+> **نشر مجاني خطوة بخطوة:** راجع [دليل النشر المجاني على Oracle Cloud](DEPLOY-FREE.md). يثبّت النظام كاملًا مع HTTPS بأمر واحد.
+
 الطريقة الموصى بها: خادم VPS بنظام Ubuntu، مع Nginx وشهادة HTTPS مجانية من Let's Encrypt.
 
 ```bash
