@@ -15,7 +15,8 @@
     "backup": "node server/scripts/backup.js",
     "reset-admin": "node server/scripts/reset-admin.js",
     "seed-demo": "node server/scripts/seed-demo.js",
-    "build-icons": "node server/scripts/build-icons.js"
+    "build-icons": "node server/scripts/build-icons.js",
+    "build-demo-site": "node tools/build-demo-site.mjs demo-site"
   },
   "dependencies": {
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
