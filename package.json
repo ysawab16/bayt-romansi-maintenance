@@ -1,0 +1,30 @@
+{
+  "name": "bayt-romansi-maintenance",
+  "version": "2.0.0",
+  "private": true,
+  "description": "نظام إدارة الصيانة — البيت الرومانسي",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/*.test.js",
+    "backup": "node server/scripts/backup.js",
+    "reset-admin": "node server/scripts/reset-admin.js",
+    "seed-demo": "node server/scripts/seed-demo.js",
+    "build-icons": "node server/scripts/build-icons.js"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "archiver": "^7.0.1",
+    "better-sqlite3": "^13.2.0",
+    "chart.js": "^4.6.3",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "lucide-static": "^1.94.0",
+    "multer": "^2.5.0"
+  }
+}
